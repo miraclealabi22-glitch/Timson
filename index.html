@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#171717">
+    <meta name="description" content="Books, stationery, learning supplies and useful finds for everyday life at Timson Bookshop.">
+    <title>Timson Bookshop — Useful things for every day</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="announcement">
+      <p>Discover more for learning, working and living <span aria-hidden="true">·</span> <a href="#departments">Explore Timson</a></p>
+    </div>
+
+    <main id="main">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <img class="hero-image" src="img/hero-workspace.jpg" alt="" width="1024" height="682" fetchpriority="high">
+        <div class="hero-shade" aria-hidden="true"></div>
+        <header class="site-header">
+          <div class="header-inner">
+            <button class="icon-button mobile-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </button>
+            <nav class="primary-navigation" id="primary-navigation" aria-label="Primary">
+              <a href="#home">Home</a>
+              <a href="#products">Shop</a>
+              <div class="nav-dropdown">
+                <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="category-menu">Categories <span aria-hidden="true">⌄</span></button>
+                <div class="nav-dropdown-menu" id="category-menu" hidden>
+                  <a href="#departments">Books &amp; learning</a>
+                  <a href="#departments">Stationery &amp; journals</a>
+                  <a href="#departments">Clocks &amp; timepieces</a>
+                  <a href="#departments">Everyday accessories</a>
+                </div>
+              </div>
+              <a href="#collections">New arrivals</a>
+              <a href="#story">About us</a>
+              <a href="#contact">Contact</a>
+            </nav>
+            <a class="brand-mark" href="#home" aria-label="Timson Bookshop home">
+              <img src="img/imageye___-_imgi_1_images.jpg" alt="Timson Bookshop" width="159" height="150">
+            </a>
+            <div class="header-actions">
+              <button class="icon-button search-toggle" type="button" aria-label="Open product search" aria-expanded="false" aria-controls="search-panel">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m16 16 4.5 4.5"/></svg>
+              </button>
+              <button class="icon-button cart-toggle" type="button" aria-label="Open demo shopping bag">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+                <span class="cart-count" aria-label="0 items in bag">0</span>
+              </button>
+            </div>
+          </div>
+          <div class="search-panel" id="search-panel" hidden>
+            <label for="site-search">Search the sample collection</label>
+            <div class="search-field">
+              <input id="site-search" type="search" placeholder="Try books, journals or clocks" autocomplete="off">
+              <button class="text-button search-close" type="button">Close</button>
+            </div>
+            <p class="search-note">This preview searches the sample products shown below.</p>
+          </div>
+        </header>
+
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-light">For every day, and every new idea</p>
+          <h1 id="hero-title">Everything you need.<br><span>All in one place.</span></h1>
+          <p class="hero-description">From books and stationery to everyday essentials, find useful things for learning, working and living.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#departments">Explore collection <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="#products">Shop the edit</a>
+          </div>
+        </div>
+        <a class="hero-scroll" href="#departments"><span>Scroll to discover</span><span class="scroll-line" aria-hidden="true"></span></a>
+      </section>
+
+      <section class="section departments-section" id="departments" aria-labelledby="departments-title">
+        <div class="section-heading centered">
+          <p class="eyebrow">Good things, all together</p>
+          <h2 id="departments-title">Find your kind of <em>everyday.</em></h2>
+          <p>Explore a thoughtful mix of books, school essentials and little things for home.</p>
+        </div>
+        <div class="department-grid">
+          <a class="department-card department-card-tall" href="#products">
+            <img src="img/books-promo.jpg" alt="A stack of books with their pages open" width="1024" height="768" loading="lazy">
+            <span class="department-overlay"></span>
+            <span class="department-copy"><small>Read, learn, grow</small><strong>Books &amp; learning</strong><span>Explore the edit <b aria-hidden="true">↗</b></span></span>
+          </a>
+          <a class="department-card" href="#products">
+            <img src="img/hero-workspace.jpg" alt="Notebook, ruler and pen on a wooden desk" width="1024" height="682" loading="lazy">
+            <span class="department-overlay"></span>
+            <span class="department-copy"><small>Make room for ideas</small><strong>Stationery &amp; journals</strong><span>Explore the edit <b aria-hidden="true">↗</b></span></span>
+          </a>
+          <a class="department-card" href="#products">
+            <img src="img/clock.jpg" alt="Sculptural wooden wall clock" width="1000" height="1000" loading="lazy">
+            <span class="department-overlay"></span>
+            <span class="department-copy"><small>Make time yours</small><strong>Clocks &amp; timepieces</strong><span>Explore the edit <b aria-hidden="true">↗</b></span></span>
+          </a>
+          <a class="department-card" href="#products">
+            <img src="img/socks.jpg" alt="Red knitted socks" width="720" height="960" loading="lazy">
+            <span class="department-overlay"></span>
+            <span class="department-copy"><small>Comfort in the details</small><strong>Socks &amp; accessories</strong><span>Explore the edit <b aria-hidden="true">↗</b></span></span>
+          </a>
+          <a class="department-card department-card-wide" href="#products">
+            <img src="img/notebook-writing.jpg" alt="A notebook being used at a desk" width="1024" height="682" loading="lazy">
+            <span class="department-overlay"></span>
+            <span class="department-copy"><small>Ready for the next task</small><strong>School &amp; office supplies</strong><span>Explore the edit <b aria-hidden="true">↗</b></span></span>
+          </a>
+          <a class="department-card department-card-wide" href="#products">
+            <img src="img/backpack.jpg" alt="A canvas backpack beside a vehicle" width="1024" height="682" loading="lazy">
+            <span class="department-overlay"></span>
+            <span class="department-copy"><small>Useful wherever you go</small><strong>Everyday essentials</strong><span>Explore the edit <b aria-hidden="true">↗</b></span></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="why-section" aria-labelledby="why-title">
+        <div class="section-shell">
+          <div class="why-intro">
+            <p class="eyebrow eyebrow-light">The Timson difference</p>
+            <h2 id="why-title">A little more of<br>what you <em>need.</em></h2>
+            <p>One place for the useful, the inspiring and the everyday.</p>
+          </div>
+          <div class="why-grid">
+            <article class="why-item">
+              <span class="why-number">01</span>
+              <h3>More to explore</h3>
+              <p>Books sit alongside stationery, learning tools and finds for everyday life.</p>
+            </article>
+            <article class="why-item">
+              <span class="why-number">02</span>
+              <h3>Useful by design</h3>
+              <p>A considered range for school, work, home and the moments in between.</p>
+            </article>
+            <article class="why-item">
+              <span class="why-number">03</span>
+              <h3>Easy to browse</h3>
+              <p>Find your next read, restock your desk or discover something unexpected.</p>
+            </article>
+            <article class="why-item">
+              <span class="why-number">04</span>
+              <h3>Here to help</h3>
+              <p>Questions about what you need? Get in touch when our store details are connected.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section products-section" id="products" aria-labelledby="products-title">
+        <div class="section-topline">
+          <div class="section-heading">
+            <p class="eyebrow">A few things to get started</p>
+            <h2 id="products-title">The Timson <em>edit.</em></h2>
+          </div>
+          <div class="carousel-controls" aria-label="Product carousel controls">
+            <button class="round-control" type="button" data-scroll="products-track" data-direction="-1" aria-label="Scroll products left"><span aria-hidden="true">←</span></button>
+            <button class="round-control" type="button" data-scroll="products-track" data-direction="1" aria-label="Scroll products right"><span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+        <p class="fixture-note"><span class="status-dot" aria-hidden="true"></span> Development preview: these are sample listings and prices, not live inventory.</p>
+        <div class="product-track" id="products-track">
+          <article class="product-card" data-product="books">
+            <a class="product-image" href="#contact" aria-label="Sample textbook, development fixture">
+              <img src="img/books-promo.jpg" alt="Open pages of a book" width="1024" height="768" loading="lazy">
+              <span class="product-tag">Sample listing</span>
+            </a>
+            <div class="product-info">
+              <p class="product-category">Books &amp; learning</p>
+              <h3><a href="#contact">The learning shelf</a></h3>
+              <p class="product-price">Demo price <strong>₦18,500</strong></p>
+              <button class="add-button" type="button" data-add-to-cart="The learning shelf">Add to bag <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+          <article class="product-card" data-product="stationery journal">
+            <a class="product-image" href="#contact" aria-label="Sample journal, development fixture">
+              <img src="img/notebook-writing.jpg" alt="A notebook and pen on a desk" width="1024" height="682" loading="lazy">
+              <span class="product-tag">Sample listing</span>
+            </a>
+            <div class="product-info">
+              <p class="product-category">Stationery &amp; journals</p>
+              <h3><a href="#contact">Everyday writing journal</a></h3>
+              <p class="product-price">Demo price <strong>₦7,200</strong></p>
+              <button class="add-button" type="button" data-add-to-cart="Everyday writing journal">Add to bag <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+          <article class="product-card" data-product="clocks timepieces home">
+            <a class="product-image" href="#contact" aria-label="Sample wall clock, development fixture">
+              <img src="img/clock.jpg" alt="Round decorative wooden wall clock" width="1000" height="1000" loading="lazy">
+              <span class="product-tag">Sample listing</span>
+            </a>
+            <div class="product-info">
+              <p class="product-category">Clocks &amp; timepieces</p>
+              <h3><a href="#contact">Modern wall clock</a></h3>
+              <p class="product-price">Demo price <strong>₦24,000</strong></p>
+              <button class="add-button" type="button" data-add-to-cart="Modern wall clock">Add to bag <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+          <article class="product-card" data-product="bag accessories">
+            <a class="product-image" href="#contact" aria-label="Sample everyday backpack, development fixture">
+              <img src="img/backpack.jpg" alt="Canvas backpack for everyday use" width="1024" height="682" loading="lazy">
+              <span class="product-tag">Sample listing</span>
+            </a>
+            <div class="product-info">
+              <p class="product-category">Bags &amp; accessories</p>
+              <h3><a href="#contact">Everyday carry bag</a></h3>
+              <p class="product-price">Demo price <strong>₦31,500</strong></p>
+              <button class="add-button" type="button" data-add-to-cart="Everyday carry bag">Add to bag <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+        </div>
+        <p class="empty-search" id="empty-search" hidden>No sample products match that search. Try another word.</p>
+      </section>
+
+      <section class="feature-section" aria-labelledby="feature-title">
+        <div class="feature-image">
+          <img src="img/clock.jpg" alt="Sculptural wooden wall clock in a warm neutral finish" width="1000" height="1000" loading="lazy">
+          <span class="feature-stamp">The<br>Timson<br>edit</span>
+        </div>
+        <div class="feature-copy">
+          <p class="eyebrow eyebrow-light">A thoughtful find</p>
+          <h2 id="feature-title">Make time for<br><em>good things.</em></h2>
+          <p>A featured moment for the pieces that make a space feel a little more like yours.</p>
+          <p class="feature-disclaimer">Illustrative product preview · no sale or live availability is being advertised.</p>
+          <a class="button button-light" href="#collections">Explore curated collections <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="section collections-section" id="collections" aria-labelledby="collections-title">
+        <div class="section-heading centered">
+          <p class="eyebrow">Put together for you</p>
+          <h2 id="collections-title">A good place to <em>begin.</em></h2>
+          <p>Sample collections show how different departments can come together.</p>
+        </div>
+        <div class="collection-tabs" role="tablist" aria-label="Curated sample collections">
+          <button class="collection-tab is-active" type="button" role="tab" id="tab-school" aria-selected="true" aria-controls="collection-panel" data-collection="school">Back to school</button>
+          <button class="collection-tab" type="button" role="tab" id="tab-workspace" aria-selected="false" aria-controls="collection-panel" data-collection="workspace" tabindex="-1">Study &amp; workspace</button>
+          <button class="collection-tab" type="button" role="tab" id="tab-lifestyle" aria-selected="false" aria-controls="collection-panel" data-collection="lifestyle" tabindex="-1">Time &amp; lifestyle</button>
+        </div>
+        <div class="collection-panel" id="collection-panel" role="tabpanel" aria-labelledby="tab-school">
+          <div class="collection-feature">
+            <div class="collection-photo">
+              <img src="img/hero-workspace.jpg" alt="A writing desk with notebook, ruler and pen" width="1024" height="682" loading="lazy">
+            </div>
+            <div class="collection-copy">
+              <p class="eyebrow">A sample collection</p>
+              <h3>Ready for a fresh start.</h3>
+              <p>Build a useful routine with learning materials, stationery and everyday carry essentials.</p>
+              <ul class="collection-list">
+                <li>Books for learning</li>
+                <li>Notebooks and writing tools</li>
+                <li>Bags and everyday accessories</li>
+              </ul>
+              <a class="arrow-link" href="#products">Browse sample picks <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+        <p class="fixture-note collection-note">Collection concepts are illustrative and are not connected to live stock.</p>
+      </section>
+
+      <section class="story-section" id="story" aria-labelledby="story-title">
+        <div class="story-image">
+          <img src="img/books-promo.jpg" alt="Books opened to their pages" width="1024" height="768" loading="lazy">
+          <span class="story-image-caption">Books are only the beginning.</span>
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow">Our philosophy</p>
+          <h2 id="story-title">More than a<br><em>bookshop.</em></h2>
+          <p class="story-lead">Timson brings together books, stationery, educational materials, lifestyle products and other useful finds.</p>
+          <p>From the next chapter you want to read to the small essentials that make a day run smoothly, there is always more to discover.</p>
+          <a class="arrow-link" href="#departments">Discover Timson <span aria-hidden="true">↗</span></a>
+          <div class="story-values">
+            <div><strong>Learn</strong><span>Books &amp; education</span></div>
+            <div><strong>Create</strong><span>Stationery &amp; supplies</span></div>
+            <div><strong>Live</strong><span>Everyday essentials</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="editorial-section" aria-labelledby="editorial-title">
+        <div class="section-shell editorial-heading">
+          <div>
+            <p class="eyebrow eyebrow-light">A little from every aisle</p>
+            <h2 id="editorial-title">Useful things.<br><em>New perspectives.</em></h2>
+          </div>
+          <p>Books, stationery and everyday finds, brought together for the way you live.</p>
+        </div>
+        <div class="editorial-gallery">
+          <a class="editorial-card editorial-card-large" href="#products">
+            <img src="img/books-promo.jpg" alt="A close view of open books" width="1024" height="768" loading="lazy">
+            <span><small>For curious minds</small><strong>Find a new chapter</strong></span>
+          </a>
+          <a class="editorial-card" href="#products">
+            <img src="img/notebook-writing.jpg" alt="Writing in a notebook at a desk" width="1024" height="682" loading="lazy">
+            <span><small>For ideas in progress</small><strong>Make a little room</strong></span>
+          </a>
+          <a class="editorial-card" href="#products">
+            <img src="img/backpack.jpg" alt="A well-used canvas backpack" width="1024" height="682" loading="lazy">
+            <span><small>For the everyday</small><strong>Take what you need</strong></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="reviews-section section" aria-labelledby="reviews-title">
+        <div class="reviews-intro">
+          <p class="eyebrow">A note from our community</p>
+          <h2 id="reviews-title">Good things are<br>better <em>shared.</em></h2>
+          <p>Customer stories will appear here once verified reviews are provided.</p>
+          <span class="review-disclaimer">Development placeholders — not customer testimonials.</span>
+        </div>
+        <div class="review-cards">
+          <article class="review-card">
+            <div class="review-stars" aria-label="Placeholder rating">— — — — —</div>
+            <p>Replace this space with an approved customer review.</p>
+            <span>Development placeholder</span>
+          </article>
+          <article class="review-card review-card-featured">
+            <div class="review-stars" aria-label="Placeholder rating">— — — — —</div>
+            <p>Add a verified story about a real Timson shopping experience.</p>
+            <span>Development placeholder</span>
+          </article>
+          <article class="review-card">
+            <div class="review-stars" aria-label="Placeholder rating">— — — — —</div>
+            <p>Use customer-approved words here when reviews are available.</p>
+            <span>Development placeholder</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="faq-section" id="faq" aria-labelledby="faq-title">
+        <div class="faq-shell">
+          <div class="faq-intro">
+            <p class="eyebrow eyebrow-light">Support</p>
+            <h2 id="faq-title">A few helpful<br><em>answers.</em></h2>
+            <p>Store policies and ordering details will be added once confirmed.</p>
+            <a class="button button-light" href="#contact">Contact Timson <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="faq-content">
+            <label class="faq-search">
+              <span class="visually-hidden">Search frequently asked questions</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m16 16 4.5 4.5"/></svg>
+              <input id="faq-search" type="search" placeholder="Search a question">
+            </label>
+            <div class="faq-list" id="faq-list">
+              <details class="faq-item" data-faq="products categories">
+                <summary>What products does Timson Bookshop sell?</summary>
+                <p>Books, stationery, educational materials, lifestyle products and other general merchandise are part of the range.</p>
+              </details>
+              <details class="faq-item" data-faq="order checkout">
+                <summary>How can I place an order?</summary>
+                <p>This standalone preview is not connected to checkout. Order instructions will be added when the store's shopping flow is available.</p>
+              </details>
+              <details class="faq-item" data-faq="availability stock">
+                <summary>How do I check product availability?</summary>
+                <p>The sample listings on this page do not show live inventory. Availability details will be connected to the store's product data.</p>
+              </details>
+              <details class="faq-item" data-faq="payment methods">
+                <summary>What payment methods are supported?</summary>
+                <p>Payment options have not been supplied for this preview and will be listed once confirmed.</p>
+              </details>
+              <details class="faq-item" data-faq="contact help">
+                <summary>How can I contact Timson?</summary>
+                <p>Contact details have not been provided yet. The contact section below is reserved for verified store information.</p>
+              </details>
+            </div>
+            <p class="faq-empty" id="faq-empty" hidden>No questions match that search.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter-section" aria-labelledby="newsletter-title">
+        <div class="newsletter-copy">
+          <p class="eyebrow">Stay in the know</p>
+          <h2 id="newsletter-title">A little good news<br>for your <em>inbox.</em></h2>
+          <p>Get updates on new collections and useful finds from Timson.</p>
+        </div>
+        <form class="newsletter-form" id="newsletter-form">
+          <label for="newsletter-email">Email address</label>
+          <div class="newsletter-field">
+            <input id="newsletter-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <button class="button button-primary" type="submit">Sign me up <span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="form-note">Prototype only — this form does not collect or store email addresses.</p>
+          <p class="form-message" id="newsletter-message" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a href="#home" aria-label="Timson Bookshop home"><img src="img/imageye___-_imgi_1_images.jpg" alt="Timson Bookshop" width="159" height="150"></a>
+          <p>Books and useful finds for learning, working and living.</p>
+        </div>
+        <div class="footer-column">
+          <h2>Explore</h2>
+          <a href="#departments">Departments</a>
+          <a href="#products">The Timson edit</a>
+          <a href="#collections">Curated collections</a>
+        </div>
+        <div class="footer-column">
+          <h2>Departments</h2>
+          <a href="#departments">Books &amp; learning</a>
+          <a href="#departments">Stationery &amp; journals</a>
+          <a href="#departments">Lifestyle &amp; accessories</a>
+        </div>
+        <div class="footer-column footer-contact">
+          <h2>Contact</h2>
+          <p>Store contact details will be added when confirmed.</p>
+          <a href="#faq">Visit the FAQ <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <details class="image-credits">
+        <summary>Image credits</summary>
+        <p>Books image: Horia Varlan, <a href="https://www.flickr.com/photos/10361931@N06/4268152821" rel="noreferrer">CC BY 2.0</a>. Socks image: milele, <a href="https://www.flickr.com/photos/milele/7393632874" rel="noreferrer">CC BY 2.0</a>. Other product photography is marked CC0/public domain at source.</p>
+      </details>
+      <div class="footer-bottom">
+        <p>© <span id="current-year">2026</span> Timson Bookshop. All rights reserved.</p>
+        <p>Sample storefront preview · Not connected to live inventory or checkout</p>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>
